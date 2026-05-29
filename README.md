@@ -55,9 +55,9 @@ pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
 
 ## Model weights
 
-The trained model weights (`pytorch_model/silver_sweep_9.pt`, 119 MB) are archived at:
+The trained model weights (`pytorch_model/silver_sweep_9.pt`, 124 MB) are archived at:
 
-> **Zenodo DOI**: [to be added upon publication]
+> **Zenodo DOI**: [10.5281/zenodo.20448197](https://doi.org/10.5281/zenodo.20448197)
 
 Download and place in `pytorch_model/` before running inference.
 
@@ -69,7 +69,7 @@ An end-to-end demo notebook runs the full pipeline on a 512×512 px crop of tile
 
 **Instructions:**
 
-1. Download model weights from Zenodo (DOI: [to be added upon publication]) and place at `pytorch_model/silver_sweep_9.pt`
+1. Download model weights from Zenodo ([DOI: 10.5281/zenodo.20448197](https://doi.org/10.5281/zenodo.20448197)) and place at `pytorch_model/silver_sweep_9.pt`
 2. Open the notebook:
 
 ```bash
