@@ -1,0 +1,40 @@
+# Trained model weights (archive on Zenodo — too large for git)
+*.pt
+*.pth
+*.h5
+*.mar
+
+# Large numpy arrays / training data  (demo_data/ is tracked — it's small)
+x_train*.npy
+x_val*.npy
+y_train*.npy
+y_val*.npy
+output/tests/
+stats/image_losses.pkl
+stats/mismatched_dict*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+# WandB run files (sweep configs already cleaned)
+wandb/
+
+# Raster / geospatial outputs
+*.tif
+*.tif.aux.xml
+*.gpkg
+*.gpkg-journal
+overlay*
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
