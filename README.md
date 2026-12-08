@@ -2,7 +2,7 @@
 
 U-Net model for predicting tree canopy cover from Landsat 7/8/9 satellite imagery at 15 m resolution. This repository accompanies:
 
-> **Farmer Managed Natural Regeneration Promotes Expansion of Trees on Croplands in the Sahel** — *Nature Sustainability* (under review)
+> **Expansion of Trees on Croplands in the Sahel of Niger Is Consistent with Farmer Managed Natural Regeneration** — *Nature Sustainability* (under review)
 
 The model is trained using high-resolution PlanetScope canopy maps as pseudo-labels and applied to Landsat 7/8/9 time series to produce annual tree cover predictions across the Sahel (2000–2023). Outputs feed directly into the statistical analysis in:
 https://github.com/renel33/landsat_tree_analysis
