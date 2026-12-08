@@ -1,4 +1,4 @@
-# Vegetation Mask Model
+# Sahel Tree Cover Change Model
 
 U-Net model for predicting tree canopy cover from Landsat 7/8/9 satellite imagery at 15 m resolution. This repository accompanies:
 
